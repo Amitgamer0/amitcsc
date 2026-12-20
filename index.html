@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अमित कंप्यूटर चॉइस सेंटर | बदराडीह, कबीरधाम</title>
+<meta name="description" content="अमित कंप्यूटर चॉइस सेंटर, ग्राम बदराडीह, महराजपुर, जिला कबीरधाम - आधार, पैन कार्ड, बैंकिंग, बिल भुगतान, प्रमाण पत्र और ऑनलाइन फॉर्म की सभी सेवाएँ एक ही जगह।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#0b4ea2; --blue-d:#083a7a; --saffron:#f28c1b; --green:#1b8a3a;
+    --bg:#f5f8fc; --card:#ffffff; --text:#1d2733; --muted:#5b6776;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Noto Sans Devanagari","Mangal","Nirmala UI",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.65}
+  a{color:inherit;text-decoration:none}
+
+  /* ---- top brand bar + dropdown navigation ---- */
+  .brandbar{background:#fff;border-bottom:1px solid #e5e9f0}
+  .brandin{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo .mark{width:46px;height:46px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.4rem;flex:none}
+  .logo .t1{font-weight:700;font-size:1.05rem;line-height:1.25;color:#111}
+  .logo .t2{color:#d9381e;font-weight:700;font-size:1.05rem;line-height:1.25}
+  .logo .t3{color:var(--blue);font-size:.74rem}
+  .search{display:flex}
+  .search input{border:1px solid #d6dce6;border-right:0;padding:10px 14px;font:inherit;width:240px;border-radius:4px 0 0 4px;outline:none}
+  .search input:focus{border-color:var(--blue)}
+  .search button{background:#c24d12;color:#fff;border:0;padding:0 18px;font-size:1.1rem;cursor:pointer;border-radius:0 4px 4px 0}
+
+  nav.main{position:sticky;top:0;z-index:40;background:#24408e;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .navin{max-width:1050px;margin:auto;display:flex;align-items:stretch;padding:0 16px}
+  .navin>.item{position:relative}
+  .navin>.item>a,.navin>.item>button{display:block;padding:15px 20px;color:#fff;font:inherit;font-weight:600;letter-spacing:.3px;background:none;border:0;border-right:1px solid rgba(255,255,255,.16);cursor:pointer;white-space:nowrap}
+  .navin>.item:hover>a,.navin>.item:hover>button{background:#1b3375}
+  .navin>.item.active>a{background:#17306d;border-bottom:3px solid var(--saffron)}
+  .drop{display:none;position:absolute;left:0;top:100%;min-width:260px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.22);border-top:3px solid var(--saffron);z-index:50}
+  .drop a{display:block;padding:10px 16px;color:var(--text);border-bottom:1px solid #eef1f6;font-size:.95rem}
+  .drop a:hover{background:#eef4ff;color:var(--blue)}
+  .burger{display:none;background:none;border:0;color:#fff;font:inherit;font-weight:700;font-size:1.1rem;padding:13px 16px;cursor:pointer;width:100%;text-align:left}
+  @media(min-width:861px){.navin>.item:hover>.drop,.navin>.item.open>.drop{display:block}}
+  @media(max-width:860px){
+    .burger{display:block}
+    .navin{display:none;flex-direction:column;padding:0}
+    nav.main.show .navin{display:flex}
+    .navin>.item>a,.navin>.item>button{width:100%;text-align:left;border-right:0;border-top:1px solid rgba(255,255,255,.14)}
+    .navin>.item.active>a{border-bottom:0;border-left:4px solid var(--saffron)}
+    .drop{position:static;box-shadow:none;border-top:0;background:#1b3375}
+    .drop a{color:#fff;border-bottom:1px solid rgba(255,255,255,.1);padding-left:30px}
+    .drop a:hover{background:#17306d;color:#fff}
+    .navin>.item.open>.drop{display:block}
+  }
+  @media(max-width:600px){
+    .brandin{flex-wrap:wrap}
+    .search{width:100%}
+    .search input{flex:1;width:auto}
+    .logo .t1,.logo .t2{font-size:.98rem}
+  }
+  section{scroll-margin-top:56px}
+
+  .hero{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-d) 100%);color:#fff;text-align:center;padding:48px 18px 56px}
+  .hero h1{margin:0 0 8px;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.3}
+  .hero p{margin:0 auto 22px;max-width:640px;font-size:1.05rem;opacity:.95}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:1rem}
+  .btn.call{background:var(--saffron);color:#fff}
+  .btn.wa{background:var(--green);color:#fff}
+  .btn.map{background:#fff;color:var(--blue)}
+  .badge{display:inline-block;background:rgba(255,255,255,.16);padding:4px 14px;border-radius:999px;font-size:.9rem;margin-bottom:14px}
+
+  section{max-width:1050px;margin:auto;padding:38px 16px}
+  h2.title{text-align:center;margin:0 0 6px;font-size:1.6rem;color:var(--blue)}
+  p.sub{text-align:center;margin:0 0 26px;color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+  .card{background:var(--card);border-radius:14px;padding:18px 18px 14px;box-shadow:0 2px 10px rgba(11,78,162,.08);border-top:4px solid var(--saffron)}
+  .card h3{margin:0 0 8px;font-size:1.08rem;color:var(--blue)}
+  .card ul{margin:0;padding-left:20px}
+  .card li{margin:3px 0;font-size:.97rem}
+
+  .why{background:#fff}
+  .why .grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+  .pt{text-align:center;padding:14px}
+  .pt .ic{font-size:2rem}
+  .pt b{display:block;margin-top:4px;color:var(--blue)}
+  .pt span{font-size:.93rem;color:var(--muted)}
+
+  .docs{background:#fff7ec;border:1px dashed var(--saffron);border-radius:14px;padding:18px 22px}
+  .docs h3{margin:0 0 8px;color:#a35a00}
+  .docs ul{margin:0;padding-left:20px;columns:2;column-gap:30px}
+  @media(max-width:560px){.docs ul{columns:1}}
+
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:700px){.contact{grid-template-columns:1fr}}
+  .box{background:var(--card);border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(11,78,162,.08)}
+  .box h3{margin:0 0 10px;color:var(--blue)}
+  .box p{margin:6px 0}
+  .big{font-size:1.5rem;font-weight:700;color:var(--blue)}
+
+  .notice{background:#eaf3ff;border-left:5px solid var(--blue);padding:14px 18px;border-radius:8px;font-size:.95rem}
+
+  footer{background:#0e2238;color:#cfd8e3;text-align:center;padding:22px 14px 90px;font-size:.88rem}
+  footer b{color:#fff}
+
+  .float{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:30}
+  .float a{flex:1;text-align:center;padding:14px 6px;font-weight:700;color:#fff;font-size:1rem}
+  .float .c{background:var(--saffron)}
+  .float .w{background:var(--green)}
+  @media(min-width:900px){.float{display:none}footer{padding-bottom:24px}}
+</style>
+</head>
+<body>
+
+<div class="brandbar" id="top">
+  <div class="brandin">
+    <a class="logo" href="#top">
+      <span class="mark">अ</span>
+      <span>
+        <span class="t1">अमित कंप्यूटर</span>
+        <span class="t2">चॉइस सेंटर</span><br>
+        <span class="t3">जन सेवा केंद्र (CSC) • आपकी सेवा में, गाँव में ही</span>
+      </span>
+    </a>
+    <form class="search" id="sform" role="search">
+      <input type="search" id="q" placeholder="सेवा खोजें (जैसे: आधार, पैन)" aria-label="सेवा खोजें">
+      <button type="submit" aria-label="खोजें">🔍</button>
+    </form>
+  </div>
+</div>
+
+<nav class="main" id="mainnav">
+  <button type="button" class="burger" id="burger" aria-label="मेनू खोलें">☰ मेनू</button>
+  <div class="navin">
+    <div class="item active"><a href="#top">होम</a></div>
+    <div class="item">
+      <button type="button">सेवाएँ ▾</button>
+      <div class="drop">
+        <a href="#s-aadhaar">आधार सेवाएँ</a>
+        <a href="#s-pan">पैन कार्ड</a>
+        <a href="#s-bank">बैंकिंग व पैसे का लेन-देन</a>
+        <a href="#s-cert">प्रमाण पत्र (ई-डिस्ट्रिक्ट)</a>
+        <a href="#s-id">पहचान व राशन संबंधी</a>
+        <a href="#s-health">स्वास्थ्य कार्ड</a>
+        <a href="#s-schemes">सरकारी योजनाएँ</a>
+        <a href="#s-bill">बिल भुगतान व रिचार्ज</a>
+        <a href="#s-forms">ऑनलाइन फॉर्म</a>
+        <a href="#s-ticket">टिकट बुकिंग</a>
+        <a href="#s-print">कंप्यूटर व प्रिंटिंग सेवाएँ</a>
+      </div>
+    </div>
+    <div class="item"><a href="#kyon">हमें क्यों चुनें</a></div>
+    <div class="item"><a href="#dastavez">ज़रूरी दस्तावेज़</a></div>
+    <div class="item">
+      <button type="button">संपर्क ▾</button>
+      <div class="drop">
+        <a href="tel:+918357922082">📞 कॉल करें: 8357922082</a>
+        <a href="https://wa.me/918357922082" target="_blank" rel="noopener">💬 व्हाट्सएप पर लिखें</a>
+        <a href="https://maps.app.goo.gl/rmULGgUvWZCxwj7H7" target="_blank" rel="noopener">📍 नक्शे में देखें</a>
+        <a href="#sampark">पता व संपर्क विवरण</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <span class="badge">जन सेवा केंद्र (CSC) • बदराडीह, कबीरधाम</span>
+  <h1>अमित कंप्यूटर चॉइस सेंटर</h1>
+  <p>आधार, पैन कार्ड, बैंकिंग, बिल भुगतान, प्रमाण पत्र और सभी ऑनलाइन फॉर्म — एक ही जगह, गाँव में ही, सही और भरोसेमंद सेवा के साथ।</p>
+  <div class="btns">
+    <a class="btn call" href="tel:+918357922082">📞 अभी कॉल करें</a>
+    <a class="btn wa" href="https://wa.me/918357922082?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%86%E0%A4%AA%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%B0%20%E0%A4%B8%E0%A5%87%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener">💬 व्हाट्सएप करें</a>
+    <a class="btn map" href="https://maps.app.goo.gl/rmULGgUvWZCxwj7H7" target="_blank" rel="noopener">📍 नक्शे में देखें</a>
+  </div>
+</div>
+
+<section id="sevayen">
+  <h2 class="title">हमारी सेवाएँ</h2>
+  <p class="sub">नीचे दी गई सभी सेवाएँ उपलब्धता और सरकारी पोर्टल की स्थिति के अनुसार दी जाती हैं।</p>
+  <p id="nores" style="display:none;text-align:center;color:var(--muted)">इस नाम की कोई सेवा सूची में नहीं मिली। कृपया फोन पर पूछें: <b>8357922082</b></p>
+  <div class="grid" id="svcgrid">
+
+    <div class="card" id="s-aadhaar"><h3>🪪 आधार सेवाएँ</h3><ul>
+      <li>आधार डाउनलोड / प्रिंट</li>
+      <li>नाम, पता, जन्मतिथि सुधार</li>
+      <li>मोबाइल नंबर / ईमेल लिंक व अपडेट</li>
+      <li>बायोमेट्रिक व फोटो अपडेट</li>
+      <li>आधार स्टेटस जाँच</li>
+    </ul></div>
+
+    <div class="card" id="s-pan"><h3>💳 पैन कार्ड</h3><ul>
+      <li>नया पैन कार्ड आवेदन</li>
+      <li>पैन में सुधार / अपडेट</li>
+      <li>खोया पैन कार्ड दोबारा प्राप्त करना</li>
+      <li>ई-पैन डाउनलोड</li>
+      <li>पैन-आधार लिंक करना</li>
+    </ul></div>
+
+    <div class="card" id="s-bank"><h3>🏦 बैंकिंग व पैसे का लेन-देन</h3><ul>
+      <li>AEPS से पैसे निकालना (आधार आधारित)</li>
+      <li>खाता खुलवाना</li>
+      <li>बैलेंस जाँच व मिनी स्टेटमेंट</li>
+      <li>पैसे ट्रांसफर (DMT)</li>
+      <li>बैंक से जुड़े ऑनलाइन काम में सहायता</li>
+    </ul></div>
+
+    <div class="card" id="s-cert"><h3>📜 प्रमाण पत्र (ई-डिस्ट्रिक्ट)</h3><ul>
+      <li>जाति प्रमाण पत्र</li>
+      <li>आय प्रमाण पत्र</li>
+      <li>निवास प्रमाण पत्र</li>
+      <li>जन्म व मृत्यु प्रमाण पत्र</li>
+      <li>अन्य ई-डिस्ट्रिक्ट सेवाएँ</li>
+    </ul></div>
+
+    <div class="card" id="s-id"><h3>🗳️ पहचान व राशन संबंधी</h3><ul>
+      <li>वोटर आईडी नया / सुधार</li>
+      <li>वोटर आईडी डाउनलोड</li>
+      <li>राशन कार्ड संबंधी आवेदन व सुधार</li>
+      <li>डिजिलॉकर खाता बनाना</li>
+      <li>ड्राइविंग लाइसेंस संबंधी ऑनलाइन आवेदन</li>
+    </ul></div>
+
+    <div class="card" id="s-health"><h3>🏥 स्वास्थ्य कार्ड</h3><ul>
+      <li>आयुष्मान भारत कार्ड</li>
+      <li>आभा (ABHA) हेल्थ आईडी कार्ड</li>
+      <li>ई-श्रम कार्ड पंजीकरण</li>
+    </ul></div>
+
+    <div class="card" id="s-schemes"><h3>🌾 सरकारी योजनाएँ</h3><ul>
+      <li>पीएम किसान सम्मान निधि (e-KYC सहित)</li>
+      <li>पेंशन योजनाओं के आवेदन</li>
+      <li>बीमा योजनाएँ (PMJJBY, PMSBY)</li>
+      <li>अटल पेंशन योजना</li>
+      <li>अन्य सरकारी योजनाओं में आवेदन की सहायता</li>
+    </ul></div>
+
+    <div class="card" id="s-bill"><h3>💡 बिल भुगतान व रिचार्ज</h3><ul>
+      <li>बिजली बिल</li>
+      <li>पानी बिल, गैस बिल</li>
+      <li>मोबाइल रिचार्ज</li>
+      <li>DTH रिचार्ज</li>
+      <li>इंटरनेट / ब्रॉडबैंड बिल</li>
+    </ul></div>
+
+    <div class="card" id="s-forms"><h3>📝 ऑनलाइन फॉर्म</h3><ul>
+      <li>सरकारी व निजी नौकरी के फॉर्म</li>
+      <li>परीक्षा व प्रवेश फॉर्म</li>
+      <li>छात्रवृत्ति (स्कॉलरशिप) फॉर्म</li>
+      <li>परिणाम (रिजल्ट) व एडमिट कार्ड डाउनलोड</li>
+      <li>रोज़गार पंजीयन</li>
+    </ul></div>
+
+    <div class="card" id="s-ticket"><h3>🚆 टिकट बुकिंग</h3><ul>
+      <li>रेलवे टिकट</li>
+      <li>बस टिकट</li>
+      <li>हवाई टिकट</li>
+    </ul></div>
+
+    <div class="card" id="s-print"><h3>🖨️ कंप्यूटर व प्रिंटिंग सेवाएँ</h3><ul>
+      <li>फोटोकॉपी, प्रिंट (रंगीन व सादा)</li>
+      <li>स्कैन व लैमिनेशन</li>
+      <li>पासपोर्ट साइज़ फोटो</li>
+      <li>टाइपिंग, बायोडाटा व आवेदन पत्र बनाना</li>
+      <li>पीडीएफ बनाना / फोटो साइज़ बदलना</li>
+    </ul></div>
+
+    <div class="card" id="s-more"><h3>➕ और भी सेवाएँ</h3><ul>
+      <li>कोई भी सरकारी ऑनलाइन आवेदन</li>
+      <li>जो सेवा सूची में न दिखे, उसके लिए फोन पर पूछें</li>
+    </ul></div>
+
+  </div>
+</section>
+
+<section id="kyon" class="why" style="max-width:none">
+  <div style="max-width:1050px;margin:auto">
+    <h2 class="title">हमें क्यों चुनें?</h2>
+    <p class="sub">आपका समय और पैसा बचाने के लिए</p>
+    <div class="grid">
+      <div class="pt"><div class="ic">🏡</div><b>गाँव में ही सुविधा</b><span>शहर या ब्लॉक के चक्कर काटने की ज़रूरत नहीं</span></div>
+      <div class="pt"><div class="ic">⚡</div><b>तेज़ और सही काम</b><span>फॉर्म की गलतियों से बचाव</span></div>
+      <div class="pt"><div class="ic">🤝</div><b>भरोसेमंद सेवा</b><span>हर काम की पूरी जानकारी व मार्गदर्शन</span></div>
+      <div class="pt"><div class="ic">📱</div><b>फोन पर पूछताछ</b><span>आने से पहले कॉल या व्हाट्सएप से जानकारी लें</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="dastavez">
+  <h2 class="title">आम तौर पर लगने वाले दस्तावेज़</h2>
+  <p class="sub">सेवा के अनुसार दस्तावेज़ बदल सकते हैं, आने से पहले पूछ लेना बेहतर है।</p>
+  <div class="docs">
+    <h3>साथ लेकर आएँ</h3>
+    <ul>
+      <li>आधार कार्ड (मूल)</li>
+      <li>आधार से जुड़ा मोबाइल नंबर (साथ में)</li>
+      <li>पासपोर्ट साइज़ फोटो</li>
+      <li>बैंक पासबुक</li>
+      <li>राशन कार्ड / निवास का प्रमाण</li>
+      <li>पुराने प्रमाण पत्र (यदि हों)</li>
+      <li>शैक्षणिक दस्तावेज़ (फॉर्म के अनुसार)</li>
+      <li>संबंधित सेवा के अन्य ज़रूरी कागज़</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sampark">
+  <h2 class="title">संपर्क करें</h2>
+  <p class="sub">किसी भी सेवा की जानकारी या शुल्क के लिए हमसे पूछें</p>
+  <div class="contact">
+    <div class="box">
+      <h3>📞 फोन / व्हाट्सएप</h3>
+      <p class="big"><a href="tel:+918357922082">8357922082</a></p>
+      <p><a class="btn call" href="tel:+918357922082">कॉल करें</a></p>
+      <p><a class="btn wa" href="https://wa.me/918357922082" target="_blank" rel="noopener">व्हाट्सएप पर लिखें</a></p>
+    </div>
+    <div class="box">
+      <h3>📍 हमारा पता</h3>
+      <p><b>अमित कंप्यूटर चॉइस सेंटर</b></p>
+      <p>ग्राम – बदराडीह<br>पोस्ट – महराजपुर<br>जिला – कबीरधाम<br>पिन कोड – 491995</p>
+      <p><a class="btn map" style="border:2px solid var(--blue)" href="https://maps.app.goo.gl/rmULGgUvWZCxwj7H7" target="_blank" rel="noopener">नक्शे में खोलें</a></p>
+    </div>
+  </div>
+
+  <div class="notice" style="margin-top:22px">
+    <b>ज़रूरी सूचना:</b> सुरक्षा के लिए अपना आधार नंबर, OTP, ATM पिन या बैंक की गोपनीय जानकारी फोन, मैसेज या व्हाट्सएप पर किसी को न भेजें। ऐसी जानकारी केवल केंद्र पर आकर, काम के समय ही दें।
+  </div>
+</section>
+
+<footer>
+  <p><b>अमित कंप्यूटर चॉइस सेंटर</b><br>ग्राम बदराडीह, पोस्ट महराजपुर, जिला कबीरधाम – 491995 • फोन: 8357922082</p>
+  <p>यह एक निजी सेवा केंद्र की वेबसाइट है, यह कोई सरकारी पोर्टल नहीं है। सेवाएँ व शुल्क समय-समय पर बदल सकते हैं।</p>
+  <p>© <span id="yr">2026</span> अमित कंप्यूटर चॉइस सेंटर। सर्वाधिकार सुरक्षित।</p>
+</footer>
+
+<div class="float">
+  <a class="c" href="tel:+918357922082">📞 कॉल करें</a>
+  <a class="w" href="https://wa.me/918357922082" target="_blank" rel="noopener">💬 व्हाट्सएप</a>
+</div>
+
+<script>
+(function(){
+  var nav=document.getElementById('mainnav');
+  var items=[].slice.call(document.querySelectorAll('.navin>.item'));
+  document.getElementById('burger').addEventListener('click',function(){nav.classList.toggle('show');});
+  items.forEach(function(it){
+    var b=it.querySelector('button');
+    if(!b)return;
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      var was=it.classList.contains('open');
+      items.forEach(function(x){x.classList.remove('open');});
+      if(!was)it.classList.add('open');
+    });
+  });
+  document.addEventListener('click',function(e){
+    if(e.target.closest&&(e.target.closest('.drop a')||e.target.closest('.navin>.item>a')))nav.classList.remove('show');
+    items.forEach(function(x){x.classList.remove('open');});
+  });
+  var q=document.getElementById('q');
+  function run(){
+    var v=q.value.trim().toLowerCase(),shown=0;
+    [].slice.call(document.querySelectorAll('#svcgrid .card')).forEach(function(c){
+      var ok=!v||c.textContent.toLowerCase().indexOf(v)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    document.getElementById('nores').style.display=(v&&!shown)?'block':'none';
+  }
+  q.addEventListener('input',run);
+  document.getElementById('sform').addEventListener('submit',function(e){
+    e.preventDefault();run();
+    document.getElementById('sevayen').scrollIntoView({behavior:'smooth'});
+  });
+})();
+</script>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
